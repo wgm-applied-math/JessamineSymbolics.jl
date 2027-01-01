@@ -174,14 +174,14 @@ function insert_dot(e)
     end
 end
 
-"""
-    compile_to_function(g_spec::GenomeSpec, genome::AbstractGenome)
+# """
+#     compile_to_function(g_spec::GenomeSpec, genome::AbstractGenome)
 
-Compile a genome to a function.  The returned value is a callable
-object that takes a vector of inputs and a vector of parameters,
-and produces an array of outputs, equivalent to calling
-`run_genome_to_last`.
-"""
+# Compile a genome to a function.  The returned value is a callable
+# object that takes a vector of inputs and a vector of parameters,
+# and produces an array of outputs, equivalent to calling
+# `run_genome_to_last`.
+# """
 
 
 """
